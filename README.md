@@ -4,7 +4,8 @@ Modern Android music player (Kotlin, Media3 ExoPlayer, custom real-time PCM DSP)
 
 ## Download APK
 
-Grab the ready-to-install signed APK (`v1.0.0`, Android 7.0–15 / API 24–35) from the **Releases** tab on GitHub.
+- **Direct Download (`v1.0.0`, 12 MB, Android 7.0–15 / API 24–35):** [Download AuraMusic9D.apk](https://github.com/magrerounak194-arch/aura-music-9d/raw/main/release/AuraMusic9D.apk)
+- File path in repo: `release/AuraMusic9D.apk`
 
 ## Themes Included
 
