@@ -1,0 +1,3 @@
+-keepattributes *Annotation*,Signature
+-keep class com.auramusic.player.** { *; }
+-dontwarn androidx.media3.**

@@ -1,0 +1,5 @@
+<resources>
+    <color name="aura_bg_default">#8882E6</color>
+    <color name="aura_accent">#F25435</color>
+    <color name="aura_white">#FFFFFF</color>
+</resources>
